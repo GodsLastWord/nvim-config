@@ -14,4 +14,5 @@ vim.opt.smartcase = true
 
 vim.opt.laststatus = 3
 
-vim.opt.scrolloff = 20
+vim.opt.scrolloff = 999
+
