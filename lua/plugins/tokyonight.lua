@@ -13,5 +13,7 @@ return {
                 colors.bg_statusline = colors.none
             end,
         })
+
+        vim.cmd[[colorscheme tokyonight-moon]]
     end
 }
