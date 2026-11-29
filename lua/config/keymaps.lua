@@ -1,7 +1,8 @@
-vim.keymap.set("n", "<leader>e", "<cmd>Neotree toggle<CR>", { desc = "Explore files" })
+vim.keymap.set("n", "<leader>e", "<cmd>Neotree toggle<cr>", { desc = "Explore files" })
 
-vim.keymap.set("n", "<leader>tt", "<cmd>ToggleTerm direction=tab<CR>", { desc = "Open Terminal" })
-vim.keymap.set("n", "<leader>th", "<cmd>ToggleTerm direction=horizontal<CR>", { desc = "Open Terminal Horizontally" })
+vim.keymap.set("n", "<leader>tt", "<cmd>ToggleTerm direction=tab<cr>", { desc = "Open Terminal" })
+vim.keymap.set("n", "<leader>th", "<cmd>ToggleTerm direction=horizontal<cr>", { desc = "Open Terminal Horizontally" })
+vim.keymap.set("n", "<leader>tv", "<cmd>ToggleTerm direction=vertical size=" .. math.floor(vim.o.columns / 2) .. "<cr>", { desc = "Open Terminal Vertically" })
 
 vim.keymap.set("n", "<leader>fc", vim.lsp.buf.format, { desc = "Format Code" })
 
