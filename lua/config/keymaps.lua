@@ -3,7 +3,6 @@ vim.keymap.set("n", "<leader>e", "<cmd>Neotree toggle<cr>", { desc = "Explore fi
 vim.keymap.set("n", "<leader>tt", "<cmd>ToggleTerm direction=tab<cr>", { desc = "Open Terminal" })
 vim.keymap.set("n", "<leader>th", "<cmd>ToggleTerm direction=horizontal<cr>", { desc = "Open Terminal Horizontally" })
 vim.keymap.set("n", "<leader>tv", "<cmd>ToggleTerm direction=vertical size=" .. math.floor(vim.o.columns / 2) .. "<cr>", { desc = "Open Terminal Vertically" })
-vim.keymap.set("t", "<ESC>", "<C-\\><C-N>", { desc = "Back to Normal mode" })
 
 vim.keymap.set("n", "<leader>fc", vim.lsp.buf.format, { desc = "Format Code" })
 
