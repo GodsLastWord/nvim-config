@@ -5,7 +5,6 @@ return {
         default_im_select = "1033",
         set_default_events = { "InsertLeave" },
         set_previous_events = { "InsertEnter" },
-        async_switch_im = false,
+        async_switch_im = true
     }
 }
-
