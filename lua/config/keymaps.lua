@@ -2,7 +2,8 @@ vim.keymap.set("n", "<leader>e", "<cmd>Neotree toggle<cr>", { desc = "Explore fi
 
 vim.keymap.set("n", "<leader>tt", "<cmd>ToggleTerm direction=tab<cr>", { desc = "Open Terminal" })
 vim.keymap.set("n", "<leader>th", "<cmd>ToggleTerm direction=horizontal<cr>", { desc = "Open Terminal Horizontally" })
-vim.keymap.set("n", "<leader>tv", "<cmd>ToggleTerm direction=vertical size=" .. math.floor(vim.o.columns / 2) .. "<cr>", { desc = "Open Terminal Vertically" })
+vim.keymap.set("n", "<leader>tv", "<cmd>ToggleTerm direction=vertical size=" .. math.floor(vim.o.columns / 2) .. "<cr>",
+    { desc = "Open Terminal Vertically" })
 
 vim.keymap.set("n", "<leader>fc", vim.lsp.buf.format, { desc = "Format Code" })
 
@@ -17,3 +18,5 @@ local telescope_builtin = require("telescope.builtin")
 
 vim.keymap.set("n", "<leader>ff", telescope_builtin.find_files, { desc = "Find a file" })
 vim.keymap.set("n", "<leader>fs", telescope_builtin.grep_string, { desc = "Find a string" })
+
+vim.keymap.set("i", "<C-ш>", "<C-w>");
