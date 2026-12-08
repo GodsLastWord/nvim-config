@@ -13,7 +13,14 @@ return {
                 position = "current",
                 mappings = {
                     ["z"] = "expand_all_subnodes",
-                    ["Z"] = "close_all_subnodes"
+                    ["Z"] = "close_all_subnodes",
+                    ["o"] = function(state)
+                        local node = state.tree:get_node()
+
+                        if node then
+                            vim.ui.open(node.name)
+                        end
+                    end
                 }
             },
             filesystem = {

@@ -20,3 +20,7 @@ vim.keymap.set("n", "<leader>ff", telescope_builtin.find_files, { desc = "Find a
 vim.keymap.set("n", "<leader>fs", telescope_builtin.grep_string, { desc = "Find a string" })
 
 vim.keymap.set("i", "<C-ш>", "<C-w>");
+
+vim.keymap.set("n", "<leader>o", function()
+    vim.ui.open(vim.fn.expand("%"))
+end, { desc = "Open with the default app" })
