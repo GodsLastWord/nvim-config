@@ -6,11 +6,9 @@ return {
                 "clangd",
                 "cssls",
                 "html",
-                "jdtls",
                 "lua_ls",
                 "pyright",
                 "ts_ls",
-                "intelephense",
             },
         },
         dependencies = {
